@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopKart Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>ShopKart</h2>
+        <a href="#" class="active">Dashboard</a>
+        <a href="#">Products</a>
+        <a href="#">Customers</a>
+        <a href="#">Orders</a>
+    </div>
+
+    <div class="main-content">
+
+        <header>
+            <h1>Admin Dashboard</h1>
+            <p>Welcome to ShopKart</p>
+        </header>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Total Customers</h3>
+                <h2 id="totalCustomers">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Products</h3>
+                <h2 id="totalProducts">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Orders</h3>
+                <h2 id="totalOrders">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Sales</h3>
+                <h2 id="totalSales">₹0</h2>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Order Status Summary</h2>
+            <div id="orderStatus">Loading...</div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Sales Overview</h2>
+            <div class="chart-container">
+                <canvas id="salesChart"></canvas>
+            </div>
+            <p id="chartMessage"></p>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Top 3 Customers</h2>
+            <div id="topCustomers">Loading...</div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Low Stock Products</h2>
+            <div id="lowStock">Loading...</div>
+        </section>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
